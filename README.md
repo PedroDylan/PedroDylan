@@ -14,6 +14,7 @@ Computer Science student at **IFCE (Federal Institute of Ceará)**, based in For
 
 Machine learning project that forecasts dengue alert levels for municipalities in Ceará, Brazil.
 
+- **Repository:** [previsao-alerta-dengue-ceara](https://github.com/PedroDylan/previsao-alerta-dengue-ceara)
 - **Problem:** time series classification on public data
 - **Stack:** Python, machine learning
 - **Status:** in development
@@ -22,6 +23,7 @@ Machine learning project that forecasts dengue alert levels for municipalities i
 
 Team-built web platform for managing projects and teams, inspired by Trello and Jira.
 
+- **Repository:** [RAG-Project-Manager](https://github.com/PedroDylan/RAG-Project-Manager)
 - **Highlight:** task recommendation and allocation powered by LLMs and RAG
 - **Stack:** Java, Spring Boot, PostgreSQL with vector search, JavaScript/TypeScript
 - **Status:** in development
@@ -44,10 +46,19 @@ Team-built web platform for managing projects and teams, inspired by Trello and 
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 
+## Course projects
+
+- [File system simulator](https://github.com/PedroDylan/simulador-sistema-arquivos): in-memory file system comparing inode storage with linked blocks, with benchmarks (Python)
+- [PGM subimage finder](https://github.com/PedroDylan/localizador-subimagens-pgm): locates 100×100 crops inside a grayscale image by mean squared error (C)
+
+## Coursework
+
+- [cadeiras-faculdade](https://github.com/PedroDylan/cadeiras-faculdade): assignments and exercise lists organized by semester and course (Python, C and Java)
+- [Reconhecimento de Padrões](https://github.com/PedroDylan/Reconhecimento-de-Padroes): pattern recognition activities, from regression and MLP to SVM, K-Means and PCA (Python)
+
 ## More repositories
 
 - [Weather Tracker](https://github.com/PedroDylan/react-weather-app), [Study Timer](https://github.com/PedroDylan/Cronometro-React) and [Pokedex](https://github.com/PedroDylan/React-Pokedex): React applications
-- [Coursework](https://github.com/PedroDylan/faculdade): data structures and regression exercises
 
 ## Contact
 
